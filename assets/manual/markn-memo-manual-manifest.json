@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "appName": "Mark'n Memo",
-  "versionName": "1.1.22",
-  "versionCode": 27,
-  "updated": "2026-11-14",
-  "sourceSha256": "9d111cb34dbb9cb94e200ed516d34ce8b602d82cc8991411da882cdd6dfed317",
-  "generatedAtUtc": "2026-11-14T00:51:34Z",
+  "versionName": "1.1.23",
+  "versionCode": 28,
+  "updated": "2026-11-30",
+  "sourceSha256": "2ec5df37e54ac00c6f9d674999272a7dd960bf3da0c91fd5a65147f1ab73b34e",
+  "generatedAtUtc": "2026-11-30T07:24:30Z",
   "pages": [
     "apps/markn-memo/manual.html",
     "en-us/apps/markn-memo/manual.html"
