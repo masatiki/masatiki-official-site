@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>マーくんマイク | Mark’n Mike — Masatiki</title>
+<meta name="description" content="Windowsで日本語を音声入力。ChatGPTの入力候補をTabで取り込み、修正から送信までマウスで操作できる無料アプリです。">
+<style>
+*{box-sizing:border-box}body{margin:auto;color:#152e37;font:16px/1.85 system-ui,"Yu Gothic",sans-serif;background:#fffefa}main,header,footer{width:min(1100px,91%);margin:auto}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}header,footer{padding:22px 0}a{color:#006956;text-underline-offset:5px}header a:first-child{font-size:23px;color:inherit;font-weight:850;text-decoration:none}section{padding:clamp(22px,4vw,58px);border-radius:32px}.hero{background:linear-gradient(120deg,#def6ed,#eff8ff);display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:24px}h1,h2,h3,p{margin:0 0 14px}h1{font-size:clamp(34px,4vw,55px);letter-spacing:-.04em;line-height:1.32}h2{line-height:1.45;font-size:clamp(24px,3vw,34px)}small,.note,footer{font-size:14px;color:#465f64}strong{color:#006956} .cta{display:inline-block;padding:13px 21px;background:#006956;color:white;text-decoration:none;border-radius:14px;font-weight:bold}.cta:hover{background:#004c42}figure{margin:0;background:white;border-radius:24px;box-shadow:0 18px 36px #123d3712;padding:24px}figcaption{font-size:13px;color:#526467}output{display:block;min-height:100px;border-bottom:1px solid #dae9e5;padding:18px 0;font-size:19px;overflow-wrap:anywhere}.bar{display:flex;align-items:center;gap:8px;padding:15px 0}.bar img{width:54px;height:54px;object-fit:contain}button{font:inherit;font-weight:bold;background:#edf6f4;border:0;border-radius:12px;padding:8px 12px;color:#114d46;cursor:pointer}button:hover{background:#c5eddf}button:last-child{background:#153b45;color:white}#status{font-size:14px;min-height:3.7em;margin:0}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:28px 0}.steps article{border-top:2px solid #9acfc1;padding-top:14px}.memo{background:#fff0d5}.memo img{border-radius:18px}.memo div{flex:1;min-width:min(100%,260px)}.memo p{margin:0}footer{border-top:1px solid #ddd;margin-top:36px}
+@media(max-width:820px){.hero,.steps{grid-template-columns:1fr}figure{padding:16px}.bar{gap:5px}.bar img{width:42px;height:42px}button{padding:8px}.bar{flex-wrap:wrap}header{font-size:14px}}
+</style>
+<header><a href="https://masatiki.com/">Masatiki</a><a href="#memo">マーくんメモを見る ↓</a></header>
+<main>
+<section class="hero"><div>
+<p><strong>Mark’n Mike　マーくんマイク</strong></p>
+<h1>マウスを握ったまま、<br>ChatGPTに返信。</h1>
+<p>候補がそのまま使えたら、［Tab］で取り込んで［送信］。ひと言足したいときは、マイクを押して話すだけ。</p>
+<a class="cta" href="https://apps.microsoft.com/detail/9NBRM08M5V6W?hl=ja-JP&amp;gl=JP">Microsoft Store で無料入手 ↗</a>
+<div class="note">Windows x64 用 · 日本語音声入力にはマイクが必要です</div>
+</div>
+<figure><figcaption>体験デモ ｜ 録音も外部送信もしません</figcaption>
+<output id="msg" style="color:#657981">もう少し短くまとめてください。</output>
+<div class="bar"><img src="../assets/img/markn-mike.png" alt="マーくんマイクのイラスト"><button id="tab">Tab</button><button id="del" aria-label="末尾を一文字削除">⌫</button><button id="send">送信</button></div>
+<p id="status" aria-live="polite">［Tab］で薄い文字の候補を取り込んでみましょう。</p>
+<noscript>デモにはJavaScriptが必要です。</noscript></figure></section>
+<section><h2>入力欄のそばで、選ぶ。話す。送る。</h2>
+<p>マイクにポインターを重ねると操作バーが開きます。最初に設定で［送信（ChatGPT）］をオンにしましょう。</p>
+<div class="steps">
+<article><strong>01　候補を使う</strong><p>ChatGPTがTabキーで確定できる候補を表示したら、バーの［Tab］をクリックします。</p></article>
+<article><strong>02　自分の言葉を足す</strong><p>マイクを押して話し、同じ場所で停止。余分な部分はマウスで選んで［⌫］で消せます。</p></article>
+<article><strong>03　確認して送る</strong><p>録音を止めても自動では送信されません。文章を読み返してから［送信］をクリックします。</p></article>
+</div>
+<h2>検索やメモにも、声で入力。</h2>
+<p>対応する検索欄やメモ帳でも使えます。ボタンの大きさや順番を調整して、よく使うものだけを手元に。</p>
+<p class="note">文字起こしはPC内で行います。入力した文章は入力先のアプリやサービスで扱われます。候補の表示や送信操作は利用環境により異なります。Mark’n MikeはMasatikiが開発したアプリで、OpenAIの公式製品ではありません。</p></section>
+<section class="row memo" id="memo"><img src="https://masatiki.com/assets/img/markn-memo-icon.png" width="72" height="72" alt=""><div><strong>Mark’n Memo　マーくんメモ</strong><h2>外出先では、声でメモ。</h2><p>歩いているときに浮かんだアイデアも、忘れたくない買い物リストも。スマホで声や文字に残せます。</p></div><a class="cta" href="https://masatiki.com/apps/markn-memo.html">マーくんメモを見る →</a></section>
+</main><footer>© Masatiki <a href="https://masatiki.com/contact.html">お問い合わせ</a></footer>
+<script>
+const el=id=>document.getElementById(id),msg=el('msg'),hint=el('status'),sample=msg.textContent;
+let active=false;
+el('tab').onclick=()=>{if(active)return;active=true;msg.textContent=sample;msg.style.color='#152e37';hint.textContent='候補が入りました。［⌫］で修正するか、［送信］を試してください。'};
+el('del').onclick=()=>{if(!active)return;msg.textContent=Array.from(msg.textContent).slice(0,-1).join('');if(!msg.textContent){active=false;hint.textContent='［Tab］で候補をもう一度入れられます。'}};
+el('send').onclick=()=>{if(!active){hint.textContent='先に［Tab］で候補を取り込んでください。';return}active=false;msg.textContent='✓ 送信の操作を体験しました';hint.textContent='実際には送信されていません。［Tab］でもう一度試せます。'};
+</script></html>
